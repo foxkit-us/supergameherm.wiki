@@ -20,6 +20,8 @@ Building on MSVC is pretty straightforward, but a little "fun":
 </code>
 
 * add `#define restrict` at the top of sgherm.h
+    * do note you can do `#define restrict __restrict` on VC++ 2010 and it will work correctly.
+* use '/TP' (Force C++ mode) _EVERYWHERE_, we use C99 things that require "C++ emulation" unfortunately
 
 ## Build options
 * Do *not* use /Zp1, it causes 'divide by zero' errors
