@@ -5,6 +5,8 @@ Building on MSVC is pretty straightforward, but a little "fun":
 * stdbool.h (just "copy con stdbool.h" to vc\include\ if you like)
 * stdint.h
 
+<code>
+
     #pragma once
     typedef signed char int8_t;
     typedef signed short int16_t;
@@ -15,6 +17,7 @@ Building on MSVC is pretty straightforward, but a little "fun":
     typedef unsigned short uint16_t;
     typedef unsigned int uint32_t;
     typedef unsigned __int64 uint64_t;
+</code>
 
 * add `#define restrict` at the top of sgherm.h
 
