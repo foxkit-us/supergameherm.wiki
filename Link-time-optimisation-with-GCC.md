@@ -8,10 +8,10 @@ Anecdotal reports say that ld.gold can give up to a 0.5x speed increase.
 
 Note that each one was run three times (with Pokémon Red), averaged, and rounded off. More advanced statistical analysis is needed (including stddev, etc.). All results are in cycles per second.
 
-| Backend | Without LTO                          | With LTO (ld.bfd)                     |
-|:-------:|--------------------------------------|---------------------------------------|
-| SDL2    | 29089769.925 (6.936x GB, 3.468x GBC) | 48238463.460 (11.501x GB, 5.750x GBC) |
-| caca    | 20803288.683 (4.960x GB, 2.480x GBC) | 29571508.348 (7.050x GB, 3.525x GBC)  |
-| null    | 35575082.127 (8.482x GB, 4.241x GBC) | 68070390.958 (16.229x GB, 8.115x GBC) |
+| Frontend | Without LTO                          | With LTO (ld.bfd)                     |
+|:--------:|--------------------------------------|---------------------------------------|
+| SDL2     | 29089769.925 (6.936x GB, 3.468x GBC) | 48238463.460 (11.501x GB, 5.750x GBC) |
+| caca     | 20803288.683 (4.960x GB, 2.480x GBC) | 29571508.348 (7.050x GB, 3.525x GBC)  |
+| null     | 35575082.127 (8.482x GB, 4.241x GBC) | 68070390.958 (16.229x GB, 8.115x GBC) |
 
 On average, a 2x speed increase is possible! Incredible.
