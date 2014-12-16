@@ -6,12 +6,17 @@ The system used is an Inspiron 17" laptop from Dell. The scaling governor was se
 
 Anecdotal reports say that ld.gold can give up to a 0.5x speed increase.
 
-Note that each one was run three times (with Pokémon Red), averaged, and rounded off. More advanced statistical analysis is needed (including stddev, etc.). All results are in cycles per second.
+Note that each one was run ten times (with Pokémon Red) for 5 seconds, the mean and standard deviation calculated, and rounded off. All results are in cycles per second.
 
 | Frontend | Without LTO                          | With LTO (ld.bfd)                     |
 |:--------:|--------------------------------------|---------------------------------------|
-| SDL2     | 29089769.925 (6.936x GB, 3.468x GBC) | 48238463.460 (11.501x GB, 5.750x GBC) |
-| caca     | 20803288.683 (4.960x GB, 2.480x GBC) | 29571508.348 (7.050x GB, 3.525x GBC)  |
-| null     | 35575082.127 (8.482x GB, 4.241x GBC) | 68070390.958 (16.229x GB, 8.115x GBC) |
-
+| SDL2     | 29516792.671 (7.037x GB, 3.519x GBC) | 51456844.450 (12.268x GB, 6.134x GBC) |
+|          | stdev: 459375.529                    | stdev: 335568.548                     |
+|          | (0.110x GB, 0.055x GBC)              | (0.080x GB, 0.040x GBC)               |
+| caca     | 21173603.320 (5.048x GB, 2.524x GBC) | 29364498.048 (7.000x GB, 3.501x GBC)  |
+|          | stdev: 104203.199                    | stdev: 119992.254                     |
+|          | (0.025x GB, 0.012x GBC)              | (0.029x GB, 0.014x GBC)               |
+| null     | 35838183.290 (8.544x GB, 4.272x GBC) | 68163002.369 (16.251x GB, 8.126x GBC) |
+|          | stdev: 123512.265                    | stdev: 317073.635                     |
+|          | (0.029x GB, 0.015x GBC)              | (0.076x GB, 0.038x GBC)               |
 On average, a 2x speed increase is possible! Incredible.
