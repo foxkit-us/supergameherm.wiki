@@ -11,12 +11,10 @@ Note that each one was run ten times (with Pokémon Red) for 5 seconds, the mean
 | Frontend | Without LTO                          | With LTO (ld.bfd)                     |
 |:--------:|--------------------------------------|---------------------------------------|
 | SDL2     | 29516792.671 (7.037x GB, 3.519x GBC) | 51456844.450 (12.268x GB, 6.134x GBC) |
-|          | stdev: 459375.529                    | stdev: 335568.548                     |
-|          | (0.110x GB, 0.055x GBC)              | (0.080x GB, 0.040x GBC)               |
+| stddev   | 459375.529 (0.110x GB, 0.055x GBC)   | 335568.548  (0.080x GB, 0.040x GBC)   |
 | caca     | 21173603.320 (5.048x GB, 2.524x GBC) | 29364498.048 (7.000x GB, 3.501x GBC)  |
-|          | stdev: 104203.199                    | stdev: 119992.254                     |
-|          | (0.025x GB, 0.012x GBC)              | (0.029x GB, 0.014x GBC)               |
+| stddev   | 104203.199 (0.025x GB, 0.012x GBC)   | 119992.254 (0.029x GB, 0.014x GBC)    |
 | null     | 35838183.290 (8.544x GB, 4.272x GBC) | 68163002.369 (16.251x GB, 8.126x GBC) |
-|          | stdev: 123512.265                    | stdev: 317073.635                     |
-|          | (0.029x GB, 0.015x GBC)              | (0.076x GB, 0.038x GBC)               |
-On average, a 2x speed increase is possible! Incredible.
+| stddev   | 123512.265 (0.029x GB, 0.015x GBC)   | 317073.635 (0.076x GB, 0.038x GBC)    |
+
+On average, a 2x speed increase is possible! This is surprising and rather incredible.
