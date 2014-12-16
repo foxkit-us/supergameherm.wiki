@@ -2,7 +2,9 @@
 LTO, also known as Interprocedural optimisation ([see this](http://en.wikipedia.org/wiki/Interprocedural_optimization)), is an optimisation compilers can do to produce far better code in many cases. SuperGameHerm may benefit enormously from this, as it can turn many memory space calls to simple jumps (causing a considerable speedup in the process).
 
 # Results
-The system used is an Inspiron 17" laptop from Dell. The scaling governor was set to performance. The CPU is a (rather underpowered) "Intel(R) Core(TM) i3-3227U CPU @ 1.90GHz". The OS was Kubuntu 14.10, with GCC 4.8.2. Clang wouldn't cooperate so it was not tested (hence the title). Only ld.bfd was tested as CMake was not cooperating. Anecdotal reports say that ld.gold can give up to a 0.5x speed increase.
+The system used is an Inspiron 17" laptop from Dell. The scaling governor was set to performance. The CPU is a (rather underpowered) "Intel(R) Core(TM) i3-3227U CPU @ 1.90GHz". The OS was Kubuntu 14.10, with GCC 4.8.2. Clang wouldn't cooperate so it was not tested (hence the title). Only ld.bfd was tested as CMake was not cooperating. Cooperation problems are hereby pinned on Kubuntu being developer-hostile.
+
+Anecdotal reports say that ld.gold can give up to a 0.5x speed increase.
 
 Note that each one was run three times (with Pokémon Red), averaged, and rounded off. More advanced statistical analysis is needed (including stddev, etc.). All results are in cycles per second.
 
