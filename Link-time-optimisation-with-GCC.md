@@ -15,4 +15,4 @@ Each row represents a given frontend. The frontends were run ten times (with Pok
 | caca    | 21173603.320<br>(5.048x GB, 2.524x GBC) | 104203.199<br>(0.025x GB, 0.012x GBC) | 29364498.048<br>(7.000x GB, 3.501x GBC)  | 119992.254<br>(0.029x GB, 0.014x GBC) |
 | null    | 35838183.290<br>(8.544x GB, 4.272x GBC) | 123512.265<br>(0.029x GB, 0.015x GBC) | 68163002.369<br>(16.251x GB, 8.126x GBC) | 317073.635<br>(0.076x GB, 0.038x GBC) |
 
-On average, a 2x speed increase is possible! This is surprising and rather incredible.
+On average, a 2x speed increase is possible, a pretty decent speedup. More investigation is needed into enabling this and how it will perform on other OS'es, backends, and toolchains; as well as effects on stability.
