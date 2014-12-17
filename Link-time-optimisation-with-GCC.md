@@ -6,7 +6,8 @@ The system used is an Inspiron 17" laptop from Dell. The scaling governor was se
 
 Anecdotal reports say that ld.gold can give up to a 0.5x speed increase.
 
-Note that each one was run ten times (with Pokémon Red) for 5 seconds, the mean and standard deviation calculated, and rounded off. All results are in cycles per second.
+## Data
+Each row represents a given frontend. The frontends were run ten times (with Pokémon Red) for 5 seconds, and timing data collected. The mean and standard deviation were calculated, and rounded off to 3 places. All results are in cycles per second.
 
 | Backend | Without LTO                              | Without LTO (stddev)                   | With LTO (ld.bfd)                         | With LTO (ld.bfd) (stddev)             |
 |:-------:|------------------------------------------|----------------------------------------|-------------------------------------------|----------------------------------------|
