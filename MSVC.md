@@ -6,4 +6,4 @@ Building on MSVC should "Just Work" if you can meet some requirements and follow
 
 ## Build options
 * Do *not* use /Zp1, it causes 'divide by zero' errors
-* If you're using VC++ 6, it doesn't support the cast in print_cycles, you have to change the math to signed.  We won't do this in trunk, the arcane VC++ 6 compiler does not need support in trunk, it's not thar hard anyway.
+* If you're using VC++ 6, it doesn't support the cast in print_cycles, you have to change the math to signed.  We won't do this in trunk, the arcane VC++ 6 compiler does not need support in trunk, it's not that hard anyway.
