@@ -1,34 +1,9 @@
-Building on MSVC is pretty straightforward, but a little "fun":
+Building on MSVC should "Just Work" if you can meet some requirements and follow the text (it isn't hard, really!) - and then you can play your games on your favourite Windows PC.
 
 ## Requirements / assumptions
 * Microsoft Visual C++ 6.0 or higher (we cannot support 5.0, sorry)
-* stdbool.h (just "copy con stdbool.h" to vc\include\ if you like)
-* stdint.h
-
-<code>
-
-    #pragma once
-    typedef signed char int8_t;
-    typedef signed short int16_t;
-    typedef signed int int32_t;
-    typedef signed __int64 int64_t;
-    
-    typedef unsigned char uint8_t;
-    typedef unsigned short uint16_t;
-    typedef unsigned int uint32_t;
-    typedef unsigned __int64 uint64_t;
-</code>
-
-* add `#define restrict` at the top of sgherm.h
-    * do note you can do `#define restrict __restrict` on VC++ 2010 and it will work correctly.
-* use '/TP' (Force C++ mode) _EVERYWHERE_, we use C99 things that require "C++ emulation" unfortunately
+* CMake.  Note, the code will build on VC++ 6 on platforms that don't support CMake (Win9x, NT 4) but CMake is required to make the project files.  If you are masochistic - heaven help you - you can try and make it yourself by adding all the .c files, but you'll have to handwrite a config.h (not worth it, just run cmake on win2k and copy the project files like I do!)
 
 ## Build options
 * Do *not* use /Zp1, it causes 'divide by zero' errors
-* Use /Oa to simulate 'restrict' on MSVC before 2010
-* Use /Og (Global optimisation) and /Gr (__fastcall by default) to improve performance dramatically
-    * do note, however, that /Gr will require you to declare the print.h methods __cdecl due to varargs.
-
-## Future
-* maybe someday I'll commit a .vcproj that works
-* perhaps some #ifdefs in a 'platform.h' (do not put it everywhere.)
+* If you're using VC++ 6, it doesn't support the cast in print_cycles, you have to change the math to signed.  We won't do this in trunk, the arcane VC++ 6 compiler does not need support in trunk, it's not thar hard anyway.
