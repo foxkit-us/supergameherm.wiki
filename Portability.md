@@ -38,7 +38,13 @@ Edit `cmake/Modules/cflags.cmake` and add your compiler to `set_cflags`, adding 
 
 This one is slightly more involved than the compiler bits. It is recommended you consult an existing frontend such as the libcaca and SDL2 frontends for details on how to do this. All your frontend work should be in `src/frontends/<frontend name>`, and all includes for the frontend should be in `include/frontends/<frontend name>`. Try to ensure clean separation of frontend components in all new code.
 
-You may also have to add your platform to `cmake/Modules/platform.cmake` and ensure it is detected. Make sure you add find modules to detect any external libraries you require! Failure to use a proper find module for external libraries will likely result in your port being **rejected**. 
+You may also have to add your platform to `cmake/Modules/platform.cmake` and ensure it is detected. Make sure you add find modules to detect any external libraries you require! Failure to use a proper find module for external libraries will likely result in your port being **rejected**.
+
+# Porting to a new OS
+
+If you have to port to a new OS (that isn't POSIX), you might have to not only port to a new compiler and frontend, but you may also have to port portions of SuperGameHerm's code to it. While we do have some "standard library" shims in place that should work everywhere, they're far from optimal.
+
+A good port to a new OS will include their own implementations for various things, such as getting file sizes and memory mapping. See `src/util.c` and `src/mmap.c` for things you should port. Note that ports that rely on the "standards-compliant" glue are likely to be rejected, unless the OS in question do not implement API's for the given functionality.
 
 # Submission
 
