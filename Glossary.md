@@ -20,7 +20,7 @@ A technique used by games to address more than the GameBoy's limit of 8192 bytes
 
 ## DMG
 
-**Dot** **Matrix** **Game**. Nintendo's code name for the original Game Boy.
+**D**ot **M**atrix **G**ame (*not* GameBoy). Nintendo's code name for the original Game Boy.
 
 ## DMA
 
