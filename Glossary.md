@@ -24,7 +24,7 @@ A technique used by games to address more than the GameBoy's limit of 8192 bytes
 
 ## DMA
 
-**D**irect **M**emory **A**ccess. Google will tell you more; for the DMG, there was one type of DMA to copy things from memory to OAM. There are other types on the CGB; you may hear HDMA tossed about **H**igh **DMA**.
+**D**irect **M**emory **A**ccess. Google will tell you more; for the DMG, there was one type of DMA to copy things from memory to OAM. There are other types on the CGB; you may hear HDMA tossed about; it means **H**igh **DMA**.
 
 ## MBC
 
