@@ -16,7 +16,7 @@ A technique used by games to address more than the GameBoy's limit of 8192 bytes
 
 ## CGB
 
-**C**olour **Game** **B**oy. Pretty obvious.
+**C**olour **G**ame **B**oy. Pretty obvious.
 
 ## DMG
 
