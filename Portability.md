@@ -14,7 +14,7 @@ Right now the two major extensions we use in the absence of C11 support are anon
 
 ## Compilers only supporting C89
 
-You're shit out of luck here. Tell your vendor to upgrade their shit. If they refuse, get a compiler whose vendors aren't completely brain-damaged. You will have to do way more than just add shims for bool and stdint. You'll probably have to change C99 style comments as well.
+You're shit out of luck here. Tell your vendor to upgrade their compiler to a half-modern standard. If they refuse, get a compiler whose vendors aren't completely brain-damaged. You will have to do way more than just add shims for bool and stdint. You'll probably have to change C99 style comments as well.
 
 ## Compilers only supporting K&R C
 
