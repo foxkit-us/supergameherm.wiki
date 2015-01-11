@@ -6,7 +6,7 @@ Tabs. **No spaces**. We use 8-space tabs, we suggest you do the same. Line conti
 
 Many editors have a default where `case` statements are indented by one level; this is discouraged. Use the following form:
 
-`switch(foo)
+```switch(foo)
 {
 case 1:
 	foo;
@@ -14,7 +14,7 @@ case 2:
 	bar;
 default:
 	break;
-}`
+}```
 
 Indentation in braces is always increased by one level. Try to avoid nesting more than a few deep.
 
@@ -30,9 +30,9 @@ To avoid dangling else problems, you must always use braces with `if` statements
 
 It is encouraged to indent preprocessor directives after a conditional like so, unless a loss of clarity would result:
 
-`#ifdef foo
+```#ifdef foo
 #	define loldongs
-#endif //foo`
+#endif //foo```
 
 At every `#endif`, use a comment to show what ifdef it belonged to, for clarity's sake.
 
