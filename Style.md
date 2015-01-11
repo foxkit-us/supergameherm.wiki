@@ -32,9 +32,11 @@ To avoid dangling else problems, you must always use braces with `if` statements
 
 It is encouraged to indent preprocessor directives after a conditional like so, unless a loss of clarity would result:
 
-```#ifdef foo
+```C
+#ifdef foo
 #	define loldongs
-#endif //foo```
+#endif //foo
+```
 
 At every `#endif`, use a comment to show what ifdef it belonged to, for clarity's sake.
 
