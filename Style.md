@@ -6,7 +6,8 @@ Tabs. **No spaces**. We use 8-space tabs, we suggest you do the same. Line conti
 
 Many editors have a default where `case` statements are indented by one level; this is discouraged. Use the following form:
 
-```switch(foo)
+```C
+switch(foo)
 {
 case 1:
 	foo;
@@ -14,7 +15,8 @@ case 2:
 	bar;
 default:
 	break;
-}```
+}
+```
 
 Indentation in braces is always increased by one level. Try to avoid nesting more than a few deep.
 
