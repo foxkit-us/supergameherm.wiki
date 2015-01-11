@@ -54,4 +54,6 @@ No semicolons after braces, except in `struct`, `union`, `typedef`, and `enum` d
 
 It is encouraged, but not required, to prefer `enum` over `#define`'d constants.
 
+`for(vartype x = ...` is prohibited, as it breaks the build on Visual Studio, which will result in @awilfox breaking a blood vessel.
+
 Try to prevent your lines from spilling over 80 characters.
