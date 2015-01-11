@@ -46,7 +46,7 @@ If you have to port to a new OS (that isn't POSIX), you might have to not only p
 
 A good port to a new OS will include their own implementations for various things, such as getting file sizes and memory mapping. See `src/util.c` and `src/mmap.c` for things you should port. Note that ports that rely on the "standards-compliant" glue are likely to be rejected, unless the OS in question do not implement API's for the given functionality.
 
-On the CMake style of things, see `cmake/Modules/platform.cmake`.
+On the CMake side of things, see `cmake/Modules/platform.cmake`.
 
 # Submission
 
