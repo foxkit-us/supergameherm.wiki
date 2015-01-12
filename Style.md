@@ -24,7 +24,7 @@ When spliting a line, add an indent to the split; in case you have to split one 
 
 # Braces
 
-Allman style. Braces go on their own line, always, indented the same as the statement above. Some existing may have `} else {`; this is strongly discouraged, as it is inconsistent.
+Allman style. Braces go on their own line, always, indented the same as the statement above. Some existing code may have `} else {`; this is strongly discouraged, as it is inconsistent.
 
 To avoid dangling else problems, you must always use braces with `if` statements. No exceptions. No matter if there is one condition, even. Experience has shown that the common idiom results in hard to track down bugs if the conditional later needs to expand. Same story with loops.
 
